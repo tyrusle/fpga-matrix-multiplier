@@ -1,0 +1,50 @@
+# Simulation & Waveform Artifacts
+*.log
+*.jou
+*.pb
+*.wdb
+*.vcd
+*.fst
+*.ghw
+*.vvp
+obj_dir/
+work/
+transcript
+vsim.wlf
+
+# Xilinx Vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
+*.bit
+*.bin
+*.ltx
+*.mcs
+.Xil/
+
+# Intel Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+*.qpf
+*.qsf
+*.sof
+*.pof
+*.rpt
+*.summary
+
+# Lattice Diamond / Radiant
+impl1/
+*.ldf
+*.rdf
+*.jed
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
