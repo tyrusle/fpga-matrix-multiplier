@@ -37,6 +37,7 @@ simulation/
 *.pof
 *.rpt
 *.summary
+build/
 
 # Lattice Diamond / Radiant
 impl1/
