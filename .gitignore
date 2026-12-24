@@ -38,6 +38,7 @@ simulation/
 *.rpt
 *.summary
 build/
+__pycache__/
 
 # Lattice Diamond / Radiant
 impl1/
